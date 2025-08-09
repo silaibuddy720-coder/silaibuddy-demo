@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SilaiBuddy — Local Tailors on Tap</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <img src="logo1.jpg" alt="SilaiBuddy" class="brand" />
+    <nav>
+      <a href="#" id="link-home">Home</a>
+      <a href="#" id="link-tailors">Tailors</a>
+      <a href="#" id="link-about">About</a>
+      <a href="#" id="link-admin">Admin</a>
+      <a href="#" id="link-login">Tailor / Customer Login</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-left">
+      <h1>SilaiBuddy</h1>
+      <p class="tag">Aapki gali ke tailors — ab app pe. Find trusted local tailors & stitchers near you.</p>
+      <div class="search">
+        <input id="input-locality" placeholder="Enter locality or PIN (e.g. Golghar, Sector 5)" />
+        <button id="btn-search">Find Tailors</button>
+      </div>
+      <div class="features">
+        <div><strong>Local-first</strong><br/>Tailors from tier 2/3 cities</div>
+        <div><strong>Booking</strong><br/>Home visit for measurements</div>
+        <div><strong>Vetted</strong><br/>Admins approve tailors</div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="logo2.jpg" alt="Illustration" class="illustration" />
+    </div>
+  </main>
+
+  <section class="listings" id="results">
+    <h2>Recommended Tailors</h2>
+    <div id="tailor-list" class="cards"></div>
+  </section>
+
+  <footer class="foot">
+    <img src="logo3.jpg" alt="logovariant" class="mini" />
+    <p>SilaiBuddy — A platform connecting local tailors to customers. Demo prototype for investor review.</p>
+  </footer>
+
+  <!-- Modals -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" id="modal-close">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
